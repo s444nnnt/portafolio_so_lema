@@ -1,0 +1,58 @@
+Informe del jefe de cocina · vm · 2026-12-18 17:54 · muestra: muestras_jefe_linux.txt
+
+=== 1 · Cores y SMT (CPU lógicas) ===
+CPU lógicas: 4
+Cores físicos: 2 (2 por socket × 1 socket)
+SMT: sí (2 hilos de hardware por core)
+→ Sección 1: OK
+
+=== 2 · Carga frente a CPU lógicas (umbral: 1.0 por CPU) ===
+Carga 1 / 5 / 15 min: 5.12 / 3.40 / 2.01 · tareas en ejecución/total: 6/812
+CPU lógicas: 4 · límite: 4.00
+Carga por CPU lógica (1 min): 1.28
+Hay fila: más líneas de pasos listas que cocineros.
+→ Sección 2: ALERTA
+
+=== 3 · Los 5 procesos con más hilos ===
+PID       HILOS  NOMBRE
+2104         47  firefox
+2190         23  Isolated Web Co
+2236         21  Isolated Web Co
+1415         20  gnome-shell
+2301         12  Socket Process
+Total: 42 procesos y 200 hilos
+→ Sección 3: OK
+
+=== 4 · Los 5 con más cambios de contexto involuntarios ===
+PID      NOMBRE              VOLUNTARIOS  INVOLUNTARIOS  TIPO
+1415     gnome-shell              384120          21455  E/S o espera
+2104     firefox                   98211          13402  E/S o espera
+2190     Isolated_Web_Co           45120           9870  E/S o espera
+2655     cc1                          41           6211  cálculo
+2661     cc1                          37           5980  cálculo
+→ Sección 4: OK
+
+=== 5 · Procesos con prioridad distinta de la normal ===
+PID        NI  CLS  NOMBRE
+18          -   FF  migration/0
+19          -   FF  idle_inject/0
+23          -   FF  migration/1
+29          -   FF  migration/2
+35          -   FF  migration/3
+41        -20   TS  kworker/0:0H-kblockd
+790       -10   TS  auditd
+1461      -11   TS  wireplumber
+2690       10   TS  dnf
+2714       19   TS  updatedb
+nice < 0 (más urgentes): 3 · nice > 0 (sin apuro): 2 · tiempo real: 5
+→ Sección 5: OK
+
+=== 6 · Veredicto ===
+Sección 1: OK
+Sección 2: ALERTA
+Sección 3: OK
+Sección 4: OK
+Sección 5: OK
+Veredicto: 1 ALERTA (código 1)
+
+Informe guardado en: jefe_cocina_vm_20261218_1754.txt

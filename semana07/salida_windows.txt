@@ -1,0 +1,53 @@
+===== W1 =====
+
+NumberOfCores NumberOfLogicalProcessors
+------------- -------------------------
+            8                        16
+
+
+
+NUMBER_OF_PROCESSORS = 16
+===== W2 Â· cola de listos, cambios/s, hilos =====
+
+ProcessorQueueLength ContextSwitchesPersec Threads
+-------------------- --------------------- -------
+                   0                  5886    3511
+                   0                  6722    3507
+                   0                  6016    3507
+                   0                  5653    3504
+                   0                  5697    3503
+
+
+
+===== W3 Â· un bucle que no suelta el cocinero =====
+
+Name            PercentProcessorTime ContextSwitchesPersec ThreadState
+----            -------------------- --------------------- -----------
+powershell/24#2                   99                     0           2
+powershell/23#2                    0                     0           5
+powershell/3#2                     0                     0           5
+
+
+
+===== W4 Â· dos bucles en el procesador 0 =====
+
+Name         IDProcess PercentProcessorTime
+----         --------- --------------------
+powershell#2      9268                    5
+powershell#3     18532                   91
+
+
+
+===== W5 Â· BelowNormal, RealTime y spoolsv =====
+b = Normal (Id 9268), c = BelowNormal (Id 18532)
+
+Name         IDProcess PercentProcessorTime
+----         --------- --------------------
+powershell#2      9268                   93
+powershell#3     18532                    0
+
+
+
+Clase tras pedir RealTime: High
+Mensaje de spoolsv: Excepción al establecer "PriorityClass": "Acceso denegado"
+===== FIN =====
