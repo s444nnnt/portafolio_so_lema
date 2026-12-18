@@ -1,0 +1,48 @@
+Informe del jefe de cocina · EscritorioS4n · 2026-12-18 18:15
+
+=== 1 · Cores y SMT (CPU lógicas) ===
+CPU lógicas: 16
+Cores físicos: 8 (8 por socket × 1 socket)
+SMT: sí (2 hilos de hardware por core)
+→ Sección 1: OK
+
+=== 2 · Carga frente a CPU lógicas (umbral: 1.0 por CPU) ===
+Carga 1 / 5 / 15 min: 0.53 / 0.32 / 0.16 · tareas en ejecución/total: 1/262
+CPU lógicas: 16 · límite: 16.00
+Carga por CPU lógica (1 min): 0.03
+La carga cabe en los cocineros disponibles.
+→ Sección 2: OK
+
+=== 3 · Los 5 procesos con más hilos ===
+PID       HILOS  NOMBRE
+8             2  init
+2             2  init-systemd(ka
+1562          1  ps
+1561          1  awk
+1560          1  head
+Total: 24 procesos y 26 hilos
+→ Sección 3: OK
+
+=== 4 · Los 5 con más cambios de contexto involuntarios ===
+PID      NOMBRE              VOLUNTARIOS  INVOLUNTARIOS  TIPO
+1        systemd                     766             37  E/S o espera
+40       systemd-journal             137             31  E/S o espera
+51       systemd-udevd               213             14  E/S o espera
+93       systemd-logind             1032              9  E/S o espera
+231      systemd                     108              8  E/S o espera
+→ Sección 4: OK
+
+=== 5 · Procesos con prioridad distinta de la normal ===
+PID        NI  CLS  NOMBRE
+nice < 0 (más urgentes): 0 · nice > 0 (sin apuro): 0 · tiempo real: 0
+→ Sección 5: OK
+
+=== 6 · Veredicto ===
+Sección 1: OK
+Sección 2: OK
+Sección 3: OK
+Sección 4: OK
+Sección 5: OK
+Veredicto: OK (código 0)
+
+Informe guardado en: jefe_cocina_EscritorioS4n_20261218_1815.txt
