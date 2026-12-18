@@ -2,9 +2,9 @@
 #  Deber 7 · Informe del jefe de cocina (Windows)
 #  Sistemas Operativos · EPN · Semana 7
 # -----------------------------------------------------------------------------
-#  Autores:   Santiago Lema, <Integrante 2>
+#  Autores:   Santiago Lema (trabajo individual)
 #  Fecha:     2026-12-18
-#  Uso de IA: Sí. Claude (Anthropic) ayudó a escribir las secciones; la pareja
+#  Uso de IA: Sí. Claude (Anthropic) ayudó a escribir las secciones; el autor
 #             revisó y probó el script en su equipo.
 # -----------------------------------------------------------------------------
 #  Qué hace: revisa cómo reparte el planificador los cores entre los hilos del

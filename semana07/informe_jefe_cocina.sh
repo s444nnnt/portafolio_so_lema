@@ -3,10 +3,10 @@
 #  Deber 7 · Informe del jefe de cocina (Linux)            
 #  Sistemas Operativos · EPN · Semana 7
 # -----------------------------------------------------------------------------
-#  Autores:   Santiago Lema, <Integrante 2>
+#  Autores:   Santiago Lema (trabajo individual)
 #  Fecha:     2026-12-18
 #  Uso de IA: Sí. Claude (Anthropic) ayudó a completar las secciones a partir de las pistas;
-#             la pareja revisó y probó el script con la muestra y en su equipo.
+#             el autor revisó y probó el script con la muestra y en su equipo.
 # -----------------------------------------------------------------------------
 #  Qué debe hacer: revisar cómo reparte el jefe de cocina (planificador) los
 #  cocineros (cores) entre las líneas de pasos (hilos) del equipo y dar un veredicto.
